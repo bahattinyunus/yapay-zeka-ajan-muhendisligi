@@ -1,0 +1,4 @@
+# Çekirdek örnekler ve projeler yalnızca Python 3.10+ standart kütüphanesi ile çalışır.
+# Aşağıdaki isteğe bağlı paketler gerçek ortamda geliştirme ve test kolaylığı sağlar:
+python-dotenv>=1.0.0
+pytest>=8.0.0

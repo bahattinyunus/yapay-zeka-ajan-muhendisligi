@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+*.egg-info/
+.venv/
+venv/
+env/
+
+# Ortam ve gizli anahtarlar
+.env
+.env.local
+.env.*.local
+
+# Test ve log çıktıları
+.pytest_cache/
+.coverage
+htmlcov/
+*.log
+traces/
+*.tmp
+
+# IDE
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

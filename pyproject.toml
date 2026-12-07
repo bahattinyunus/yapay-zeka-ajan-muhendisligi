@@ -1,0 +1,11 @@
+[project]
+name = "yapay-zeka-ajan-muhendisligi"
+version = "0.1.0"
+description = "Yapay Zeka Ajan Mühendisliği açık kaynaklı eğitim, mimari rehber ve çalışan örnekler deposu."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
